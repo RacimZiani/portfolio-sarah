@@ -1,0 +1,4 @@
+# Cloudflare Pages : `npx wrangler pages deploy` publie le dossier site/ et les fonctions de functions/
+name = "portfolio-sarah"
+pages_build_output_dir = "site"
+compatibility_date = "2026-11-01"

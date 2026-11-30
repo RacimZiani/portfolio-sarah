@@ -1,0 +1,6 @@
+# Python 3.12 (versions utilisées pour générer le site ; ffmpeg est aussi nécessaire)
+pymupdf==1.28.2
+pikepdf==10.13.0.post1
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+numpy==2.5.5

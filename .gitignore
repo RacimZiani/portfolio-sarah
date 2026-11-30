@@ -1,0 +1,17 @@
+# Clés et accès : ne jamais les publier
+.env
+.env.*
+.dev.vars
+
+# Fichiers propres à une machine
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.wrangler/
+
+# Dossiers de travail (planches d'analyse, images de contrôle)
+_analyse/
+_controle/
